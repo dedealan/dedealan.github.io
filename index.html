@@ -72,7 +72,7 @@
       <p class="hero__lede">
         Lebih dari 10 tahun membangun sistem web produksi — dari API dan arsitektur
         database sampai antarmuka yang dipakai setiap hari. Bagian dari
-        <a href="https://rekanpintar.id" target="_blank" rel="noopener">Solusi Rekan Pintar</a>.
+        Solusi Rekan Pintar.
       </p>
 
       <ul class="hero__facts">
@@ -115,7 +115,7 @@
           dan deployment yang bisa diulang.
         </p>
         <p>
-          Keseharian saya di <a href="https://rekanpintar.id" target="_blank" rel="noopener">Solusi Rekan Pintar</a>
+          Keseharian saya di Solusi Rekan Pintar
           (konsultan IT &amp; pengembangan perangkat lunak, sejak 2022): merancang
           dan membangun produk ERP, POS, serta company profile berbasis CMS untuk
           bisnis yang tumbuh.
@@ -198,95 +198,174 @@
       <p class="section__num">03</p>
       <h2 class="section__title">Proyek pilihan</h2>
     </div>
-    <p class="section__note">Repositori publik terpilih dari <a href="https://github.com/dedealan?tab=repositories" target="_blank" rel="noopener">github.com/dedealan</a>.</p>
+    <p class="section__note">Produk komersial di bawah bersifat privat — kode tidak dipublikasikan, tetapi peran, arsitektur, dan stack-nya bisa dijelaskan. Repositori publik ada di bagian akhir.</p>
 
-    <ul class="work">
+    <div class="cases">
+      <article class="case reveal">
+        <a class="case__media" href="https://simadu.temporer.web.id" target="_blank" rel="noopener" aria-label="Buka situs Burayot SIMADU">
+          <img src="assets/screenshots/simadu-compro.webp" alt="Beranda company profile Burayot SIMADU" width="1800" height="1125" loading="lazy" decoding="async">
+          <span class="badge badge--live case__live">Live</span>
+        </a>
+        <div class="case__body">
+          <div class="case__top">
+            <h3>SIMADU</h3>
+            <span class="badge badge--private">Private</span>
+          </div>
+          <p class="case__summary">
+            ERP, POS mobile, dan company profile untuk Burayot SIMADU — produsen oleh-oleh khas
+            Garut dengan 60+ titik penjualan. Satu API melayani backoffice, kasir, dan situs publik:
+            master data &amp; RBAC, purchasing dengan approval berjenjang, stok multi-gudang dengan
+            batch/FEFO, POS, HRIS &amp; payroll, sampai akuntansi (COA, jurnal, neraca, laba-rugi,
+            arus kas).
+          </p>
+          <dl class="case__meta">
+            <div><dt>Peran</dt><dd>Arsitek sistem, backend, dan frontend</dd></div>
+            <div><dt>Arsitektur</dt><dd>API Laravel; Angular monorepo untuk admin dashboard dan POS mobile; CMS company profile</dd></div>
+          </dl>
+          <ul class="work__tags"><li>Laravel</li><li>Angular</li><li>TypeScript</li><li>PostgreSQL</li><li>Tailwind</li></ul>
+          <a class="case__link" href="https://simadu.temporer.web.id" target="_blank" rel="noopener">simadu.temporer.web.id <span aria-hidden="true">↗</span></a>
+        </div>
+      </article>
+
+      <article class="case reveal">
+        <div class="case__media">
+          <img src="assets/screenshots/catalogin-store.webp" alt="Halaman katalog produk Catalogin" width="1440" height="900" loading="lazy" decoding="async">
+        </div>
+        <div class="case__body">
+          <div class="case__top">
+            <h3>Catalogin</h3>
+            <span class="badge badge--private">Private</span>
+          </div>
+          <p class="case__summary">
+            Platform e-commerce dan CMS yang dipakai Itsalia dan Hamaru. Katalog bervarian,
+            promo/voucher, wishlist, checkout tamu dengan signed order token, plugin dan template
+            system, serta SEO teknis (sitemap, feed Google Shopping, llms.txt) dan CMS untuk tim
+            non-teknis.
+          </p>
+          <dl class="case__meta">
+            <div><dt>Peran</dt><dd>Arsitek dan engineer end-to-end</dd></div>
+            <div><dt>Arsitektur</dt><dd>API Laravel + SPA React; multi-bahasa; media, plugin, dan template modular</dd></div>
+          </dl>
+          <ul class="work__tags"><li>Laravel 13</li><li>React 19</li><li>TypeScript</li><li>PostgreSQL</li><li>Vite</li></ul>
+        </div>
+      </article>
+
+      <article class="case reveal">
+        <div class="case__media">
+          <img src="assets/screenshots/pintukos-dashboard.webp" alt="Dashboard manajemen kos PintuKos" width="1800" height="1125" loading="lazy" decoding="async">
+        </div>
+        <div class="case__body">
+          <div class="case__top">
+            <h3>PintuKos</h3>
+            <span class="badge badge--private">Private</span>
+          </div>
+          <p class="case__summary">
+            SaaS manajemen kos multi-tenant: properti dan kamar, penghuni, booking, tagihan,
+            deposit, tiket kerusakan dengan vendor WhatsApp, pengeluaran append-only, dan laporan
+            laba-rugi per properti dalam PDF dan Excel.
+          </p>
+          <dl class="case__meta">
+            <div><dt>Peran</dt><dd>Arsitek dan engineer end-to-end</dd></div>
+            <div><dt>Arsitektur</dt><dd>Goravel + Inertia React; RBAC Casbin per organisasi, UUIDv7, media privat per tenant, PWA</dd></div>
+          </dl>
+          <ul class="work__tags"><li>Go</li><li>Goravel</li><li>React</li><li>PostgreSQL</li><li>Casbin</li></ul>
+        </div>
+      </article>
+    </div>
+
+    <div class="subhead">
+      <h3>Produk privat lain</h3>
+      <span>6 produk</span>
+    </div>
+
+    <ul class="work work--compact">
       <li class="work__item reveal">
-        <a class="work__link" href="https://github.com/dedealan/posnote" target="_blank" rel="noopener">
+        <div class="work__card">
+          <div class="work__top">
+            <h3>Konveera</h3>
+            <span class="badge badge--private">Private</span>
+          </div>
+          <p>ERP produksi konveksi: order dan tahapan produksi, penjahitan, material, HPP, kasbon, catatan loss, dan finance — dengan permission granular per modul.</p>
+          <ul class="work__tags"><li>Go</li><li>Goravel</li><li>React</li><li>PostgreSQL</li></ul>
+        </div>
+      </li>
+
+      <li class="work__item reveal">
+        <div class="work__card">
           <div class="work__top">
             <h3>PosNote</h3>
-            <span class="work__arrow" aria-hidden="true">↗</span>
+            <span class="badge badge--private">Private</span>
           </div>
-          <p>Sistem point-of-sale dengan kasir, kategori produk, pelanggan, pencatatan utang, dan audit log — dibangun di atas Goravel (Laravel untuk Go).</p>
-          <ul class="work__tags"><li>Go</li><li>Goravel</li><li>POS</li></ul>
-        </a>
+          <p>POS ringan untuk toko: kasir, kategori produk, pelanggan, pencatatan utang, scan barcode, dan audit log.</p>
+          <ul class="work__tags"><li>Go</li><li>Goravel</li><li>React</li><li>POS</li></ul>
+        </div>
       </li>
 
       <li class="work__item reveal">
-        <a class="work__link" href="https://github.com/dedealan/kliplink" target="_blank" rel="noopener">
+        <div class="work__card">
           <div class="work__top">
-            <h3>KlipLink</h3>
-            <span class="work__arrow" aria-hidden="true">↗</span>
+            <h3>Akurat</h3>
+            <span class="badge badge--private">Private</span>
           </div>
-          <p>Pemendek tautan serverless di Cloudflare Workers dengan database D1, dasbor admin, statistik klik, dan deploy satu klik.</p>
-          <ul class="work__tags"><li>TypeScript</li><li>Cloudflare Workers</li><li>D1</li></ul>
-        </a>
+          <p>ERP multi-tenant: inventory, purchasing, finance dan payroll, settlement COD, laporan iklan, serta AI agent — data terisolasi per tenant.</p>
+          <ul class="work__tags"><li>Laravel</li><li>React</li><li>PostgreSQL</li><li>Tenancy</li></ul>
+        </div>
       </li>
 
       <li class="work__item reveal">
-        <a class="work__link" href="https://github.com/dedealan/govisit" target="_blank" rel="noopener">
+        <div class="work__card">
           <div class="work__top">
-            <h3>GoVisit</h3>
-            <span class="work__arrow" aria-hidden="true">↗</span>
+            <h3>Rekapin</h3>
+            <span class="badge badge--private">Private</span>
           </div>
-          <p>Layanan shortlink cepat di edge Cloudflare Workers + D1, lengkap dengan test suite berbasis Node test runner.</p>
-          <ul class="work__tags"><li>TypeScript</li><li>Workers</li><li>Edge</li></ul>
-        </a>
+          <p>Rekonsiliasi dan pelaporan keuangan e-commerce: impor order marketplace, mapping SKU dan COA, jurnal, laporan iklan, integrasi ekspedisi, ekspor PDF/Excel.</p>
+          <ul class="work__tags"><li>Laravel</li><li>MySQL</li><li>dompdf</li><li>SimpleXLSX</li></ul>
+        </div>
       </li>
 
       <li class="work__item reveal">
-        <a class="work__link" href="https://github.com/dedealan/bliditoko" target="_blank" rel="noopener">
+        <div class="work__card">
           <div class="work__top">
-            <h3>Bliditoko</h3>
-            <span class="work__arrow" aria-hidden="true">↗</span>
+            <h3>Stockist</h3>
+            <span class="badge badge--private">Private</span>
           </div>
-          <p>Aplikasi e-commerce berbasis Angular 11: katalog produk, keranjang, dan alur checkout.</p>
-          <ul class="work__tags"><li>Angular</li><li>TypeScript</li><li>E-commerce</li></ul>
-        </a>
+          <p>Manajemen stok dan fulfillment multi-gudang: order, inbound/outbound berjenjang, retur RTS, pickup ekspedisi, dan barcode.</p>
+          <ul class="work__tags"><li>Laravel</li><li>MySQL</li><li>Barcode</li><li>WMS</li></ul>
+        </div>
       </li>
 
       <li class="work__item reveal">
-        <a class="work__link" href="https://github.com/dedealan/test-adhivasindo" target="_blank" rel="noopener">
+        <div class="work__card">
           <div class="work__top">
-            <h3>REST API — Laravel 10</h3>
-            <span class="work__arrow" aria-hidden="true">↗</span>
+            <h3>Compro CMS</h3>
+            <span class="badge badge--private">Private</span>
           </div>
-          <p>Backend take-home: autentikasi token Sanctum, CRUD pengguna, dan endpoint pencarian di atas MySQL.</p>
-          <ul class="work__tags"><li>Laravel</li><li>Sanctum</li><li>MySQL</li></ul>
-        </a>
+          <p>Company profile dan CMS untuk bisnis logistik dan retail: hero slider, katalog layanan dan armada, peta cabang interaktif, galeri, serta pengelolaan konten tanpa developer.</p>
+          <ul class="work__tags"><li>Laravel 13</li><li>Tailwind</li><li>CMS</li><li>SQLite</li></ul>
+        </div>
       </li>
+    </ul>
 
-      <li class="work__item reveal">
-        <a class="work__link" href="https://github.com/dedealan/GASF" target="_blank" rel="noopener">
-          <div class="work__top">
-            <h3>GASF</h3>
-            <span class="work__arrow" aria-hidden="true">↗</span>
-          </div>
-          <p>Framework ringan untuk Google Apps Script — struktur modul agar otomasi spreadsheet dan dokumen tetap rapi.</p>
-          <ul class="work__tags"><li>JavaScript</li><li>Apps Script</li></ul>
-        </a>
+    <div class="subhead">
+      <h3>Open source</h3>
+      <span>3 repositori publik</span>
+    </div>
+
+    <ul class="os">
+      <li class="os__row reveal">
+        <a class="os__name" href="https://github.com/dedealan/kliplink" target="_blank" rel="noopener">KlipLink <span aria-hidden="true">↗</span></a>
+        <p class="os__desc">Pemendek tautan serverless di Cloudflare Workers + D1: redirect edge, statistik klik asinkron, dasbor admin, dan generator QR.</p>
+        <ul class="work__tags os__tags"><li>TypeScript</li><li>Workers</li><li>D1</li></ul>
       </li>
-
-      <li class="work__item reveal">
-        <a class="work__link" href="https://github.com/dedealan/olympic" target="_blank" rel="noopener">
-          <div class="work__top">
-            <h3>Olympic API</h3>
-            <span class="work__arrow" aria-hidden="true">↗</span>
-          </div>
-          <p>API Node.js untuk menampilkan data pemenang Olimpiade.</p>
-          <ul class="work__tags"><li>Node.js</li><li>REST</li></ul>
-        </a>
+      <li class="os__row reveal">
+        <a class="os__name" href="https://github.com/dedealan/govisit" target="_blank" rel="noopener">GoVisit <span aria-hidden="true">↗</span></a>
+        <p class="os__desc">Layanan shortlink cepat di edge Cloudflare Workers + D1, dengan test suite berbasis Node test runner.</p>
+        <ul class="work__tags os__tags"><li>TypeScript</li><li>Workers</li><li>Edge</li></ul>
       </li>
-
-      <li class="work__item reveal">
-        <a class="work__link" href="https://github.com/dedealan/angkot-cari" target="_blank" rel="noopener">
-          <div class="work__top">
-            <h3>Angkot Cari</h3>
-            <span class="work__arrow" aria-hidden="true">↗</span>
-          </div>
-          <p>Aplikasi web berbasis Laravel untuk mencari rute angkutan kota.</p>
-          <ul class="work__tags"><li>Laravel</li><li>PHP</li></ul>
-        </a>
+      <li class="os__row reveal">
+        <a class="os__name" href="https://github.com/dedealan/GASF" target="_blank" rel="noopener">GASF <span aria-hidden="true">↗</span></a>
+        <p class="os__desc">Framework ringan untuk Google Apps Script agar otomasi spreadsheet dan dokumen tetap terstruktur.</p>
+        <ul class="work__tags os__tags"><li>JavaScript</li><li>Apps Script</li></ul>
       </li>
     </ul>
   </section>
@@ -310,7 +389,6 @@
       </a>
 
       <ul class="contact__links">
-        <li><span>Website</span><a href="https://rekanpintar.id" target="_blank" rel="noopener">rekanpintar.id</a></li>
         <li><span>GitHub</span><a href="https://github.com/dedealan" target="_blank" rel="noopener">github.com/dedealan</a></li>
         <li><span>Perusahaan</span>Solusi Rekan Pintar</li>
       </ul>
